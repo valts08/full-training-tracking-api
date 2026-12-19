@@ -18,25 +18,25 @@ Link to live URL you can test the endpoints on - https://full-training-tracking-
 
 Services and their endpoints:
 - Auth:
-  - /register | POST
-  - /login | POST
+  - `/register` | POST
+  - `/login` | POST
 - Exercise:
-  - / | GET
-  - /:id/update | PUT
-  - /create | POST
-  - /:id/delete | DELETE
+  - `/` | GET
+  - `/:id/update` | PUT
+  - `/create` | POST
+  - `/:id/delete` | DELETE
 - User:
-  - / | GET
-  - /admin/users | GET
-  - /:id/update | PUT
-  - /create | POST
-  - /:id/delete | DELETE
+  - `/` | GET
+  - `/admin/users` | GET
+  - `/:id/update` | PUT
+  - `/create` | POST
+  - `/:id/delete` | DELETE
 - Workout:
-  - / | GET
-  - /:id | GET
-  - / | POST
-  - /:id/update | PUT
-  - /:id/delete | DELETE
+  - `/` | GET
+  - `/:id` | GET
+  - `/` | POST
+  - `/:id/update` | PUT
+  - `/:id/delete` | DELETE
 
 
 To-dos:
