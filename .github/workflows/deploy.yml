@@ -17,6 +17,6 @@ jobs:
       - name: Deploy to Railway
         run: |
           npm i -g @railway/cli
-          railway up --service=${{ vars.SVC_ID }}
+          railway up --service full-training-tracking-api
         env:
           RAILWAY_TOKEN: ${{ secrets.RAILWAY_TOKEN }}
