@@ -12,7 +12,31 @@ This will be my main project that I use for learning Backend Engineering. I will
 - Make sure your .env file includes the variables needed:
 // PORT, DATABASE_URL and JWT_SECRET
 
-- Look at the compose.yaml file as an example for a setup. Currently it only includes a setup for a cloud hosted DB and the API service will need to be run locally. When I've set up cloud hosting for the API as well, I'll update the compose file.
+- Look at the compose.yaml file as an example for a setup.
+
+Link to live URL you can test the endpoints on - https://full-training-tracking-api-production.up.railway.app/
+
+Services and their endpoints:
+- Auth:
+  - /register | POST
+  - /login | POST
+- Exercise:
+  - / | GET
+  - /:id/update | PUT
+  - /create | POST
+  - /:id/delete | DELETE
+- User:
+  - / | GET
+  - /admin/users | GET
+  - /:id/update | PUT
+  - /create | POST
+  - /:id/delete | DELETE
+- Workout:
+  - / | GET
+  - /:id | GET
+  - / | POST
+  - /:id/update | PUT
+  - /:id/delete | DELETE
 
 
 To-dos:
