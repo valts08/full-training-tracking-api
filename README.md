@@ -5,6 +5,7 @@ This will be my main project that I use for learning Backend Engineering. I will
 
 - For building the Docker image, run the following command in the terminal:
 // docker build -t training-tracker .
+  - There's a basic Docker `compose.yaml` file too
 
 - Run the Docker container using the following command:
 // docker run --env-file .env -p 3000:3000 training-tracker
